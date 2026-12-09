@@ -1,0 +1,6 @@
+name: pilot
+runs:
+  using: composite
+  steps:
+    - run: echo pilot-action-ran
+      shell: bash
